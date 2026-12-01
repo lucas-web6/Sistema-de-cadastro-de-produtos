@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema de Cadastro</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Sistema de Cadastro de produtos</h1>
+    <form id="formulario">
+      <label>Nome do Produto:</label>
+      <input type="text" name="nome" id="nome" placeholder="Digite o produto" />
+
+      <label>Preço do Produto</label>
+      <input
+        type="number"
+        name="preco"
+        id="preco"
+        placeholder="Preço do Produto"
+      />
+
+      <button type="submit">Cadastrar</button>
+      <h2>Produtos cadastrados</h2>
+
+      <ul id="lista"></ul>
+
+      <script src="index.js"></script>
+    </form>
+  </body>
+</html>
